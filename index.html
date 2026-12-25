@@ -18,6 +18,15 @@
       font-size: 2rem;
       font-weight: bold;
       margin: 0 0 16px 0;
+      animation: pulseGlow 4s ease-in-out infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% {
+        text-shadow: 0 0 4px rgba(0, 212, 224, 0.15);
+      }
+      50% {
+        text-shadow: 0 0 18px rgba(0, 212, 224, 0.55);
+      }
     }
     p.bio {
       font-size: 1rem;
@@ -28,6 +37,28 @@
     p.bio a {
       color: #0000ee;
       text-decoration: underline;
+    }
+    .sword-icon {
+      display: inline-block;
+      width: 1.15em;
+      height: 1.15em;
+      vertical-align: -0.2em;
+      margin-left: 3px;
+      transform-origin: 20% 80%;
+      animation: retroSwing 2.6s steps(2, end) infinite;
+    }
+    @keyframes retroSwing {
+      0%, 100% {
+        transform: rotate(-18deg);
+      }
+      50% {
+        transform: rotate(16deg);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      h1, .sword-icon {
+        animation: none;
+      }
     }
     hr {
       border: 0;
@@ -41,7 +72,18 @@
 
   <h1>Peter H.J. Coombs</h1>
   <p class="bio">
-    American-Canadian actor, NCAA Division I tennis player, and musician performing under the moniker <a href="https://dovechld.com" target="_blank" rel="noopener noreferrer">DOVECHLD</a>.
+    American-Canadian actor, NCAA Division I tennis player, and musician performing under the moniker
+    <a href="https://dovechld.com" target="_blank" rel="noopener noreferrer">DOVECHLD</a><svg class="sword-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" role="img">
+      <rect x="12" y="1" width="2" height="2" fill="#008b94"/>
+      <rect x="10" y="3" width="2" height="2" fill="#008b94"/>
+      <rect x="8" y="5" width="2" height="2" fill="#008b94"/>
+      <rect x="6" y="7" width="2" height="2" fill="#008b94"/>
+      <rect x="4" y="9" width="2" height="2" fill="#008b94"/>
+      <rect x="3" y="7" width="2" height="2" fill="#000000"/>
+      <rect x="7" y="11" width="2" height="2" fill="#000000"/>
+      <rect x="2" y="11" width="2" height="2" fill="#008b94"/>
+      <rect x="1" y="13" width="2" height="2" fill="#008b94"/>
+    </svg>
   </p>
   <hr>
 
