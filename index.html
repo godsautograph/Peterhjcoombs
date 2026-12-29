@@ -30,7 +30,7 @@
       padding: 24px;
     }
     h1 {
-      font-size: clamp(1.9rem, 5.2vw, 4.2rem);
+      font-size: clamp(2.4rem, 6.2vw, 5.2rem);
       font-weight: 300;
       text-transform: uppercase;
       letter-spacing: 0.28em;
@@ -39,16 +39,14 @@
       padding-left: 0.28em; /* keeps centered tracking balanced */
     }
     p.bio {
-      position: fixed;
-      bottom: 28px;
-      left: 0;
-      right: 0;
-      margin: 0 auto;
+      margin: 18px auto 0;
       padding: 0 24px;
-      font-size: clamp(0.7rem, 0.9vw, 0.82rem);
+      max-width: 760px;
+      font-size: clamp(0.72rem, 0.95vw, 0.85rem);
       font-weight: 300;
       letter-spacing: 0.08em;
-      color: rgba(255, 255, 255, 0.82);
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.85);
     }
     p.bio a {
       color: inherit;
@@ -57,16 +55,25 @@
     p.bio a:hover {
       color: #ffffff;
     }
+
+    /* Mobile-only adjustments */
     @media (max-width: 700px) {
       body {
-        background-position: center bottom;
+        background-size: cover;
+        background-position: center 15%;
+        justify-content: flex-end;
+        padding-bottom: 12vh;
       }
       h1 {
+        font-size: 2.0rem;
         letter-spacing: 0.18em;
         padding-left: 0.18em;
+        line-height: 1.2;
       }
       p.bio {
-        bottom: 20px;
+        margin-top: 12px;
+        font-size: 0.74rem;
+        padding: 0 12px;
       }
     }
   </style>
@@ -76,7 +83,7 @@
   <h1>Peter H.J. Coombs</h1>
 
   <p class="bio">
-    American-Canadian actor, NCAA Division I tennis player, and artist performing under
+    American-Canadian actor and artist performing under
     <a href="https://dovechld.com" target="_blank" rel="noopener noreferrer">DOVECHLD</a>
   </p>
 
